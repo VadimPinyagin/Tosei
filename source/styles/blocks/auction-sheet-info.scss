@@ -1,3 +1,9 @@
-.auction-sheet-info__description {
-  max-width: 375px;
+.auction-sheet-info__inner {
+  padding-inline: 20px;
+}
+
+.auction-sheet-info__description p {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.5;
 }
