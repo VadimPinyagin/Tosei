@@ -1,4 +1,4 @@
-{% import "macros/feedback-template.njk" as feedbackTemplateMacro %}
+{% import "../macros/feedback-template.njk" as feedbackMacros %}
 
-{{ feedbackTemplateMacro.feedbackTemplate(data, true) }}
-
+{% set useSlider = isFeedbackSlider if isFeedbackSlider is defined else true %}
+{{ feedbackMacros.feedbackTemplate(data, useSlider) }}

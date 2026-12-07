@@ -1,4 +1,8 @@
 .feedback-card__media{
+  --icon: url("../../icons/play.svg");
+  --icon-w: 36px;
+  --icon-h: 29px;
+
   display: grid;
   align-items: center;
   justify-items: center;
@@ -7,9 +11,9 @@
   &:before {
     content: "";
     display: block;
-    width: 36px;
-    height: 29px;
-    background: url("../../icons/play.svg") no-repeat center / contain;
+    width: var(--icon-w);
+    height: var(--icon-h);
+    background: var(--icon) no-repeat center / contain;
     z-index: 1;
     grid-area: 1/1;
     transition: transform 0.2s ease;
@@ -18,6 +22,11 @@
   &:hover::before {
     transform: scale(1.1);
   }
+}
+
+.feedback-card__media--large {
+  --icon-w: 60px;
+  --icon-h: 48px;
 }
 
 .feedback-card__author {
